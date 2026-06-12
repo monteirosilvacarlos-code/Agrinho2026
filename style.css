@@ -1,0 +1,362 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #f8f9fa;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Imagem de Capa */
+.imagem-capa {
+    position: relative;
+    width: 100%;
+    height: 85vh;
+    overflow: hidden;
+}
+
+.imagem-capa img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: zoomSuave 15s infinite alternate;
+}
+
+@keyframes zoomSuave {
+    from { transform: scale(1); }
+    to { transform: scale(1.05); }
+}
+
+.sobreposicao {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+.titulo-principal {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.subtitulo {
+    font-size: 1.4rem;
+    font-weight: 300;
+    margin-bottom: 2rem;
+    max-width: 800px;
+}
+
+.navegacao ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    background: rgba(46, 125, 50, 0.8);
+    padding: 0.8rem 1.5rem;
+    border-radius: 50px;
+}
+
+.navegacao a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.navegacao a:hover {
+    color: #c8e6c9;
+    text-decoration: underline;
+}
+
+/* Seções e Animações */
+.secao {
+    padding: 4rem 0;
+}
+
+.secao-clara {
+    background-color: #e8f5e9;
+}
+
+.secao-principal {
+    background-color: #c8e6c9;
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.secao-principal h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #1b5e20;
+}
+
+h2 {
+    font-size: 1.8rem;
+    color: #2e7d32;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.descricao-secao {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 2rem;
+    font-size: 1.1rem;
+}
+
+.animar-entrada {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.7s ease-out;
+}
+
+.animado {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.imagem-animada {
+    transition: transform 0.5s ease;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.imagem-animada:hover {
+    transform: scale(1.03);
+}
+
+.conteudo-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+/* Índice de Perda de Produtividade */
+.indicador-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.indicador-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.circulo-indicador {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: conic-gradient(#f57c00 0% 18.5%, #e0e0e0 18.5% 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem auto;
+    position: relative;
+}
+
+.circulo-indicador::after {
+    content: '';
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: white;
+    position: absolute;
+}
+
+#valorIndice {
+    position: relative;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #f57c00;
+    z-index: 1;
+}
+
+.barra-nivel {
+    width: 100%;
+    height: 12px;
+    background: #e0e0e0;
+    border-radius: 6px;
+    margin: 1rem 0;
+    overflow: hidden;
+}
+
+.nivel-perda {
+    height: 100%;
+    background: linear-gradient(90deg, #4caf50, #ff9800, #f44336);
+    transition: width 0.5s ease;
+}
+
+.legenda {
+    font-size: 0.9rem;
+    margin-top: 1rem;
+}
+
+.fatores-perda {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.fatores-perda ul {
+    list-style: none;
+    margin-top: 1rem;
+}
+
+.fatores-perda li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #f1f1f1;
+}
+
+/* Gráfico */
+.grafico-container {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.observacao {
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Cards */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+}
+
+.card-animado {
+    transition: all 0.4s ease;
+}
+
+.card-animado:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.card-imagem {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #2e7d32;
+    margin: 1rem;
+}
+
+.card p {
+    margin: 0 1rem 1.5rem;
+    color: #555;
+}
+
+/* Botões e Formulário */
+.botao {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 1rem;
+}
+
+.botao:hover {
+    background-color: #1b5e20;
+}
+
+.formulario {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.formulario input,
+.formulario textarea {
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+.mensagem-sucesso {
+    text-align: center;
+    color: #2e7d32;
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
+/* Rodapé */
+.rodape {
+    background-color: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 0;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .titulo-principal {
+        font-size: 2rem;
+    }
+    .conteudo-grid, .indicador-container {
+        grid-template-columns: 1fr;
+    }
+    .navegacao ul {
+        flex-direction: column;
+        gap: 0.5rem;
+        border-radius: 12px;
+    }
+    .imagem-capa {
+        height: 70vh;
+    }
+}

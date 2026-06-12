@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte e Futuro Sustentável - Agrinho 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Cabeçalho com Imagem de Capa -->
+    <header class="cabecalho">
+        <div class="imagem-capa">
+            <img src="https://images.unsplash.com/photo-1560493676-04071c144e7a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Campo agrícola com tecnologia e sustentabilidade">
+            <div class="sobreposicao">
+                <h1 class="titulo-principal">🌱 Agrinho 2026</h1>
+                <p class="subtitulo">Agro Forte e Futuro Sustentável</p>
+                <nav class="navegacao">
+                    <ul>
+                        <li><a href="#sobre">Sobre o Tema</a></li>
+                        <li><a href="#perda-produtividade">Índice de Perda</a></li>
+                        <li><a href="#grafico-precos">Preços de Cereais</a></li>
+                        <li><a href="#praticas">Práticas Sustentáveis</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Principal -->
+    <section class="secao-principal animar-entrada">
+        <div class="container">
+            <h2>O Agronegócio que Alimenta e Preserva</h2>
+            <p>O agro é a base da nossa economia e da alimentação do mundo. Ser forte significa produzir com qualidade, tecnologia e respeito ao meio ambiente, garantindo um futuro sustentável para todos.</p>
+            <button id="botaoSaibaMais" class="botao">Saiba Mais</button>
+        </div>
+    </section>
+
+    <!-- Sobre o Tema -->
+    <section id="sobre" class="secao secao-clara animar-entrada">
+        <div class="container">
+            <h2>Sobre o Tema</h2>
+            <div class="conteudo-grid">
+                <div class="texto">
+                    <p><strong>Agro Forte e Futuro Sustentável</strong> destaca a união entre produtividade e preservação. O agronegócio brasileiro evoluiu muito: hoje usamos tecnologia, ciência e práticas responsáveis para aumentar a produção sem destruir a natureza.</p>
+                    <p>Ser forte é gerar emprego, renda e desenvolvimento; sustentável é garantir que as próximas gerações também tenham recursos naturais, alimentos de qualidade e um planeta saudável.</p>
+                </div>
+                <div class="imagem">
+                    <img src="https://images.unsplash.com/photo-1623227868568-8b9806a3220c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Campo com tecnologia e preservação ambiental" class="imagem-animada">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Índice de Perda de Produtividade -->
+    <section id="perda-produtividade" class="secao animar-entrada">
+        <div class="container">
+            <h2>📉 Índice de Perda de Produtividade</h2>
+            <p class="descricao-secao">Esse índice mostra quanto da produção potencial é perdida por fatores como clima, pragas, manejo inadequado ou falta de tecnologia. Quanto menor o valor, mais eficiente e sustentável é a produção.</p>
+            
+            <div class="indicador-container">
+                <div class="indicador-card">
+                    <h3>Brasil - Média Geral</h3>
+                    <div class="circulo-indicador">
+                        <span id="valorIndice">18,5%</span>
+                    </div>
+                    <p class="descricao">Perda média de produtividade nas principais culturas</p>
+                    <div class="barra-nivel">
+                        <div class="nivel-perda" style="width: 18.5%"></div>
+                    </div>
+                    <p class="legenda">🔹 <strong>Baixa perda:</strong> até 10% | 🟡 <strong>Média:</strong> 10% a 20% | 🔴 <strong>Alta:</strong> acima de 20%</p>
+                </div>
+
+                <div class="fatores-perda">
+                    <h3>Principais causas de perda</h3>
+                    <ul>
+                        <li>🌦️ Variações climáticas (seca, chuva excessiva)</li>
+                        <li>🐛 Pragas e doenças sem controle adequado</li>
+                        <li>🌱 Falta de práticas conservacionistas do solo</li>
+                        <li>⚙️ Uso limitado de tecnologia no campo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gráfico de Preços de Cereais em Tempo Real -->
+    <section id="grafico-precos" class="secao secao-clara animar-entrada">
+        <div class="container">
+            <h2>📈 Preços de Cereais - Tempo Real (Simulação)</h2>
+            <p class="descricao-secao">Acompanhamento dos valores de mercado dos principais grãos, fundamentais para o planejamento sustentável da produção.</p>
+            
+            <div class="grafico-container">
+                <canvas id="graficoCereais"></canvas>
+            </div>
+            <p class="observacao">* Dados atualizados dinamicamente | Valores em R$/saca</p>
+        </div>
+    </section>
+
+    <!-- Práticas Sustentáveis -->
+    <section id="praticas" class="secao animar-entrada">
+        <div class="container">
+            <h2>🌱 Práticas que Reduzem Perdas e Garantem Futuro</h2>
+            <div class="cards-grid">
+                <div class="card card-animado">
+                    <img src="https://images.unsplash.com/photo-1593266628623-9338c650c3c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Agrofloresta" class="card-imagem">
+                    <h3>Agrofloresta</h3>
+                    <p>Combina cultivo com árvores, reduz perdas por clima e melhora o solo.</p>
+                </div>
+                <div class="card card-animado">
+                    <img src="https://images.unsplash.com/photo-1622185143455-9b9f8c5f1c06?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Irrigação Inteligente" class="card-imagem">
+                    <h3>Irrigação Inteligente</h3>
+                    <p>Usa sensores para economizar água e evitar perdas por seca ou encharcamento.</p>
+                </div>
+                <div class="card card-animado">
+                    <img src="https://images.unsplash.com/photo-1579844476960-8d7e3f28c7b7?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Controle Biológico" class="card-imagem">
+                    <h3>Controle Biológico</h3>
+                    <p>Reduz perdas por pragas sem agredir o meio ambiente.</p>
+                </div>
+                <div class="card card-animado">
+                    <img src="https://images.unsplash.com/photo-1615263669016-4b92d3d5b7a6?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Plantio Direto" class="card-imagem">
+                    <h3>Plantio Direto</h3>
+                    <p>Preserva o solo, diminui erosão e mantém a produtividade por mais tempo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="secao secao-clara animar-entrada">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <form id="formContato" class="formulario">
+                <input type="text" id="nome" placeholder="Seu nome" required>
+                <input type="email" id="email" placeholder="Seu e-mail" required>
+                <textarea id="mensagem" placeholder="Sua mensagem" rows="5" required></textarea>
+                <button type="submit" class="botao">Enviar Mensagem</button>
+            </form>
+            <p id="mensagemSucesso" class="mensagem-sucesso" style="display: none;">Mensagem enviada com sucesso! 🌱</p>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <div class="container">
+            <p>© 2026 - Projeto Agrinho | Tema: Agro Forte e Futuro Sustentável</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
